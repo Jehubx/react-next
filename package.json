@@ -1,0 +1,27 @@
+{
+  "name": "@ixluda-tech/react-next",
+  "version": "2.0.0",
+  "description": "A modern Next.js application demonstrating server-side rendering, dynamic routing, and API integration",
+  "author": "iXluda-Tech",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iXluda-Tech/react-next"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.0",
+    "typescript": "^5.4.0"
+  }
+}
